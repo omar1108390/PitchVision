@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Large / third-party media: download separately (see README)
+input_videos/*.mp4
+output_videos/*.avi
+output_videos/cropped_image.jpg
+models/*.pt
+runs/
